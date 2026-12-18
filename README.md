@@ -1,94 +1,72 @@
+<h1 align="center">Hi, I'm Amanda! 👋</h1>
 
-<div align="center">
+<h3 align="center">Systems Analysis and Development Graduate | Technology Enthusiast</h3>
 
-<img src="https://github.com/Amanda-Maciel.png" width="150" alt="Amanda's profile picture"/>
-
-# Hi, I'm Amanda! 👋
-
-### Software Architecture | AI | Data Engineering
-
-Connecting technology, architecture and business to build meaningful solutions.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amanda-Maciel)
-
-</div>
+<p align="center">
+  Exploring the intersection of Software Architecture, Artificial Intelligence, Data Engineering and Business.
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a Systems Analysis and Development graduate from IFSP, with experience in the technology and financial services environment.
-
-I'm interested in understanding how technology can solve business challenges, designing scalable solutions and exploring new possibilities through data and artificial intelligence.
+- 🎓 Graduated in Systems Analysis and Development at IFSP.
+- 🏦 Experience in the technology and financial services environment.
+- 🏗️ Interested in Software Architecture and scalable solutions.
+- 🤖 Exploring Artificial Intelligence and Data Engineering.
+- 💡 Passionate about connecting technology, business and problem-solving.
 
 ---
 
-## 🛠️ Technologies & Tools
 
-**Programming & Web**
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+## 🛠️ Tech Stack
 
-**Cloud & Data**
+### Programming Languages & Web
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+### Cloud & Data
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-**Tools & Architecture**
+### Tools & Architecture
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![TOGAF](https://img.shields.io/badge/TOGAF-Architecture-6A5ACD?style=for-the-badge)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![TOGAF](https://img.shields.io/badge/TOGAF-Architecture-6A5ACD?style=flat-square)
+---
+
 
 ---
 
 ## 🎯 Areas of Interest
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏗️ Software Architecture
-
-System design, architecture patterns, scalability and enterprise solutions.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Artificial Intelligence
-
-Generative AI, Large Language Models and intelligent applications.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Data Engineering
-
-Data pipelines, cloud data platforms and data-driven solutions.
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 Business Analysis
-
-Business requirements, process analysis and technology strategy.
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏗️ Software Architecture</h3>
+      <p>System design, architecture patterns, scalability and enterprise solutions.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Artificial Intelligence</h3>
+      <p>Generative AI, Large Language Models and intelligent applications.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Data Engineering</h3>
+      <p>Data pipelines, cloud data platforms and data-driven solutions.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Business Analysis</h3>
+      <p>Business requirements, process analysis and technology strategy.</p>
+    </td>
+  </tr>
 </table>
-
----
-
-<div align="center">
-
-### Let's connect and build something meaningful! 🚀
-
-</div>
